@@ -2,6 +2,11 @@
 
 All notable changes to this repository, newest first. Dates are when the work was committed.
 
+## 2026-12-09: samples from Push's browser (Live 13.0b30)
+
+- New guide [`guides/samples-from-push.md`](guides/samples-from-push.md): a Max for Live device with a `live.drop` (Parameter Mode Enable on) gets Push's sample browser, and the picked file arrives as a normal drop. 10 findings: the trigger, what does not count, placement, device types, read at load, several drops, what the device receives, what Push shows, the browser API, Live 12.4.16.
+- New study [`studies/2026-12-09-push-file-drop.md`](studies/2026-12-09-push-file-drop.md): the 22 test devices and the results table.
+
 ## 2026-12-09: companion tools folder
 
 - `companion-tools/` points to the three tool repositories (virtual-push, live13cli, max9cli) and says what each is used for here.

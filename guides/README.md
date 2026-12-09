@@ -12,4 +12,5 @@ One guide per subject. Each starts with what the subject is and which versions i
 | [`standalone.md`](standalone.md) | Push 3 standalone from Max for Live |
 | [`porting-to-externals.md`](porting-to-externals.md) | Porting DSP code to a compiled external for Mac, Windows and Push 3, and proving it exact |
 | [`hardware-and-sysex.md`](hardware-and-sysex.md) | Push 3 hardware: ports, SysEx, LEDs, battery and modes |
+| [`samples-from-push.md`](samples-from-push.md) | Loading samples into a Max for Live device from Push's browser (Live 13.0b30) |
 | [`testing.md`](testing.md) | Testing Push devices: the virtual Push and measurement methods |

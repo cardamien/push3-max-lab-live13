@@ -30,3 +30,4 @@ Header line of each study: `live_build` (Live version), `push_fw` (Push firmware
 | 2026-11-17 | [Looplet: the first device that draws on the Push 3 screen (full study)](2026-11-17-looplet.md) |
 | 2026-11-27 | [Push "Add to Matrix" from a Max for Live device: stock Wavetable, what a device can do, and the choice made](2026-11-27-push-add-to-matrix.md) |
 | 2026-12-01 | [Testing on Push 3 standalone without touching it: the Push bridge, the real screen and remote loading](2026-12-01-push-bridge-and-remote-testing.md) |
+| 2026-12-09 | [Loading samples into a Max for Live device from Push's browser: the live.drop trigger, what the device receives, what Push shows (Live 13.0b30)](2026-12-09-push-file-drop.md) |

@@ -51,6 +51,7 @@ Still to come: compiled externals on Push 3 standalone, and the first-picture st
 | Draw your own picture on the Push screen | [`guides/screen-drawing.md`](guides/screen-drawing.md), then the device [`devices/viz-probe/`](devices/viz-probe/) |
 | Make your device's parameters work well on Push | [`guides/banks-and-parameters.md`](guides/banks-and-parameters.md) and [`guides/design-rules.md`](guides/design-rules.md) |
 | Read touches, the jog wheel and buttons, or hide Live's dials | [`guides/controls-and-live-api.md`](guides/controls-and-live-api.md) |
+| Load a sample into a Max device from Push's browser | [`guides/samples-from-push.md`](guides/samples-from-push.md) |
 | Run a device on Push 3 standalone | [`guides/standalone.md`](guides/standalone.md) |
 | Test without a Push | the [virtual Push](https://github.com/cardamien/virtual-push) (its own repository) and [`guides/testing.md`](guides/testing.md) |
 | Talk to the Push hardware directly (SysEx, LEDs, battery) | [`guides/hardware-and-sysex.md`](guides/hardware-and-sysex.md) |
