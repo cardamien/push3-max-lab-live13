@@ -2,6 +2,10 @@
 
 All notable changes to this repository, newest first. Dates are when the work was committed.
 
+## 2026-12-09: companion tools folder
+
+- `companion-tools/` points to the three tool repositories (virtual-push, live13cli, max9cli) and says what each is used for here.
+
 ## 2026-12-08: public edition and findings from 2 to 4 December
 
 - This repository replaces the earlier public `push3-max-lab`.

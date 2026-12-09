@@ -62,6 +62,7 @@ Still to come: compiled externals on Push 3 standalone, and the first-picture st
 | [`guides/`](guides/) | One guide per subject: what holds, for which versions, with every finding tagged (Live version, Push, date, confidence). Start here. |
 | [`studies/`](studies/) | Dated investigations kept whole (method, results, evidence), such as the Looplet study and Add to Matrix. |
 | [`devices/`](devices/) | Example Max for Live devices, one folder each with its README. The four above are the featured ones. |
+| [`companion-tools/`](companion-tools/) | Pointers to the three separate repositories that hold the tools used here: virtual-push, live13cli and max9cli. |
 | [`tools/`](tools/) | Hardware tools, capture scripts, the device checker and the repository checker. |
 | [`data/`](data/) | Raw results (CSV, JSONL, logs). |
 | [`evidence/`](evidence/) | Videos, logs and probe scripts behind the studies. Screenshots live only with the devices. |
@@ -74,7 +75,7 @@ Live does not drive the Push itself. A separate program shipped inside Live, the
 
 ## Companion tools
 
-Three separate repositories hold the tools used to build and test the devices here.
+Three separate repositories hold the tools used to build and test the devices here. [`companion-tools/`](companion-tools/) lists them with what each is used for.
 
 | Repository | What it does |
 |---|---|
