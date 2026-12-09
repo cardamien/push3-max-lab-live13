@@ -1,0 +1,95 @@
+id 1
+type Song
+description This class represents a Live set.
+children cue_points CuePoint
+children return_tracks Track
+children scenes Scene
+children tracks Track
+children visible_tracks Track
+child groove_pool GroovePool
+child master_track Track
+child view View
+property appointed_device RackDevice
+property arrangement_overdub bool
+property back_to_arranger bool
+property can_capture_midi bool
+property can_jump_to_next_cue bool
+property can_jump_to_prev_cue bool
+property can_redo bool
+property can_undo bool
+property clip_trigger_quantization int
+property count_in_duration int
+property current_song_time float
+property exclusive_arm bool
+property exclusive_solo bool
+property file_path str
+property groove_amount float
+property is_ableton_link_enabled bool
+property is_ableton_link_start_stop_sync_enabled bool
+property is_counting_in bool
+property is_playing bool
+property last_event_time float
+property loop bool
+property loop_length float
+property loop_start float
+property metronome bool
+property midi_recording_quantization int
+property name str
+property nudge_down bool
+property nudge_up bool
+property overdub bool
+property punch_in bool
+property punch_out bool
+property re_enable_automation_enabled bool
+property record_mode bool
+property root_note int
+property scale_intervals IntVector
+property scale_mode bool
+property scale_name str
+property select_on_launch bool
+property session_automation_record bool
+property session_record bool
+property session_record_status int
+property signature_denominator int
+property signature_numerator int
+property song_length float
+property start_time float
+property swing_amount float
+property tempo float
+property tempo_follower_enabled bool
+property tuning_system NoneType
+function capture_and_insert_scene
+function capture_midi
+function continue_playing
+function create_audio_track
+function create_midi_track
+function create_return_track
+function create_scene
+function delete_return_track
+function delete_scene
+function delete_track
+function duplicate_scene
+function duplicate_track
+function find_device_position
+function force_link_beat_time
+function get_beats_loop_length
+function get_beats_loop_start
+function get_current_beats_song_time
+function get_current_smpte_song_time
+function is_cue_point_selected
+function jump_by
+function jump_to_next_cue
+function jump_to_prev_cue
+function move_device
+function play_selection
+function re_enable_automation
+function redo
+function scrub_by
+function set_or_delete_cue
+function start_playing
+function stop_all_clips
+function stop_playing
+function tap_tempo
+function trigger_session_record
+function undo
+done

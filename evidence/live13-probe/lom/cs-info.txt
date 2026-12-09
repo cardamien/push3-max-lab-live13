@@ -1,0 +1,26 @@
+id -1
+type Push3
+
+children controls ControlElement
+property control_names tuple
+property mxd_midi_scheduler MessageScheduler
+property pad_layout str
+property timer_instance NoneType
+property type_name str
+property view_device MaxDevice
+property view_state str
+function disconnect
+function get_control
+function get_control_by_name
+function get_control_names
+function grab_control
+function grab_control
+function grab_midi
+function has_control
+function release_control
+function release_control
+function release_midi
+function request_view_state_change
+function send_midi
+function send_receive_sysex
+done

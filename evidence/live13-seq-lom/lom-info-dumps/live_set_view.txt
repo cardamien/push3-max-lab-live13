@@ -1,0 +1,16 @@
+id 103
+type View
+description Representing the view aspects of a Live document: The Session and Arrangerview.
+child canonical_parent Song
+child detail_clip Clip
+child highlighted_clip_slot ClipSlot
+child mod_mapping_device Device
+child mod_mapping_parameter DeviceParameter
+child selected_chain Chain
+child selected_parameter DeviceParameter
+child selected_scene Scene
+child selected_track Track
+property draw_mode bool
+property follow_song bool
+function select_device
+done

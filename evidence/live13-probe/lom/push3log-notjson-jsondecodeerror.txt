@@ -1,0 +1,4 @@
+2026-11-11T00:12:58.570850=error { "message": "JSONDecodeError: Expecting value: line 1 column 1 (char 0)" }
+
+Public API call involved: request_view_state_change on the Push 3 control surface, called with a string that is not JSON.
+(Internal file paths and line numbers from the Push helper's trace were removed on 2026-12-08.)

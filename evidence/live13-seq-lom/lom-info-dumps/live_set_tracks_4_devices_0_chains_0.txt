@@ -1,0 +1,20 @@
+id 509
+type Chain
+description This class represents a group device chain in Live.
+children devices Device
+child canonical_parent RackDevice
+child mixer_device ChainMixerDevice
+property color int
+property color_index int
+property has_audio_input bool
+property has_audio_output bool
+property has_midi_input bool
+property has_midi_output bool
+property is_auto_colored bool
+property mute bool
+property muted_via_solo bool
+property name str
+property solo bool
+function delete_device
+function insert_device
+done

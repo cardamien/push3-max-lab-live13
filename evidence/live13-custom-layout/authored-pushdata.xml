@@ -1,0 +1,27 @@
+		<PushData>
+			<CustomLayouts>
+				<CustomLayout Id="0" Index="0">
+					<Mappings>
+						<CustomLayoutMapping Id="0" Identifier="3:0" Target="Filter Type" Axis="">
+							<Owner>
+								<PointeeId Value="139148" />
+							</Owner>
+						</CustomLayoutMapping>
+					</Mappings>
+				</CustomLayout>
+				<CustomLayout Id="1" Index="1">
+					<Mappings>
+						<CustomLayoutMapping Id="0" Identifier="0:4" Target="Alpha" Axis="">
+							<Owner>
+								<PointeeId Value="138976" />
+							</Owner>
+						</CustomLayoutMapping>
+						<CustomLayoutMapping Id="1" Identifier="1:4" Target="Rate" Axis="">
+							<Owner>
+								<PointeeId Value="138976" />
+							</Owner>
+						</CustomLayoutMapping>
+					</Mappings>
+				</CustomLayout>
+			</CustomLayouts>
+		</PushData>

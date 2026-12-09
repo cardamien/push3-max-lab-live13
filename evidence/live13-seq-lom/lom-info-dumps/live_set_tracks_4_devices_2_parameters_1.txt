@@ -1,0 +1,19 @@
+id 522
+type DeviceParameter
+description This class represents a (automatable) parameter within a MIDI or Audio DSP-Device.
+child canonical_parent MaxDevice
+property automation_state int
+property default_value float
+property display_value float
+property is_enabled bool
+property is_quantized bool
+property max float
+property min float
+property name str
+property original_name str
+property state int
+property value float
+function __str__
+function re_enable_automation
+function str_for_value
+done

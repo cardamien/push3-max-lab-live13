@@ -1,0 +1,33 @@
+name,route,verdict,settings,frames,planes,type,dim,mean,diff,lit
+jit.fx.alphaglue+args,gl,IDENTITY,"@thresh 0.5 @lum2alpha 1",80,4,char,960x160,150.5,0.0,96
+jit.fx.altern+args,gl,PASS,"@interval 20 20 @width 10 10",80,4,char,960x160,44.9,104.1,24
+jit.fx.bitcrush+args,gl,PASS,"@color_levels 4",80,4,char,960x160,147.3,14.8,96
+jit.fx.blur+args,gl,PASS,"@amt 4",80,4,char,960x160,102.6,65.2,96
+jit.fx.brcosa+args,gl,PASS,"@brightness 1.5 @saturation 0",80,4,char,960x160,203.0,59.6,96
+jit.fx.camera+args,gl,PASS,"@blur_amount 0.8 @tilt 0.3 @zoom 1.5",80,4,float32,960x160,93.2,81.7,96
+jit.fx.cf.bilateral,gl,IDENTITY,"",80,4,char,960x160,153.2,0.2,96
+jit.fx.cf.directional+args,gl,PASS,"@amt 8 @angle 45",80,4,char,960x160,97.6,71.5,96
+jit.fx.cf.gaussian+args,gl,PASS,"@amt 8",80,4,char,960x160,102.1,68.2,96
+jit.fx.cf.radial+args,gl,PASS,"@amt 0.5",80,4,char,960x160,112.6,45.5,96
+jit.fx.cf.sharpen+args,gl,PASS,"@amt 4",80,4,char,960x160,184.1,39.4,95
+jit.fx.co.alphablend+args,gl,PASS,"@invert 1",80,4,char,960x160,13.0,137.1,96
+jit.fx.co.chromakey+args,gl,IDENTITY,"@color 1 1 1 1 @tol 0.3",80,4,char,960x160,150.7,0.0,96
+jit.fx.co.lighten+args,gl,IDENTITY,"@amount 1 1 1 1",80,4,char,960x160,153.4,0.5,96
+jit.fx.co.lumakey+args,gl,IDENTITY,"@luma 0.9 @tol 0.2",80,4,char,960x160,150.7,0.0,96
+jit.fx.delay+args,gl,PASS,"@delay 20",80,4,char,960x160,153.0,5.4,96
+jit.fx.dimmap+args,gl,PASS,"@invert 1 0",80,4,char,960x160,103.0,97.4,96
+jit.fx.eclipse+args,gl,PASS,"@steps 8 4 @enable_tint 1",80,4,char,960x160,72.7,95.1,96
+jit.fx.hue+args,gl,PASS,"@hue 120",80,4,char,960x160,153.5,47.0,96
+jit.fx.rota+args,gl,PASS,"@theta 0.5 @zoom 1.4 1.4",80,4,char,960x160,165.5,77.0,96
+jit.fx.slide+args,gl,PASS,"@slide_down 20 @slide_up 20",80,4,char,960x160,155.1,10.4,96
+jit.fx.tp.delay+args,gl,IDENTITY,"@delay 20",80,4,char,960x160,150.4,1.5,96
+jit.fx.tr.gridwipe+args,gl,PASS,"@wipe 0.5 0.5",80,4,char,960x160,104.0,75.1,96
+jit.fx.tr.huefade+args,gl,PASS,"@amt 0.5",80,4,char,960x160,95.0,70.3,96
+jit.fx.tr.rotfade+args,gl,PASS,"@amt 0.5",80,4,char,960x160,70.5,95.1,96
+jit.fx.tr.shrinkwipe+args,gl,PASS,"@wipe 0.5 0.5",80,4,char,960x160,127.0,28.0,96
+jit.fx.tr.slide+args,gl,PASS,"@amt 0.5",80,4,char,960x160,119.1,89.0,96
+jit.fx.tr.vignettes+args,gl,PASS,"@wipe 0.5",80,4,char,960x160,88.5,87.8,96
+jit.fx.tr.xfade+args,gl,PASS,"@xfade 0.5",80,4,char,960x160,112.3,51.9,96
+jit.fx.tr.zoomfade+args,gl,PASS,"@amt 0.5",80,4,char,960x160,69.1,95.9,96
+jit.fx.wake+args,gl,PASS,"@fb 0.9 @ff 0.3",80,4,char,960x160,226.9,73.8,96
+jit.fx.an.min,gl,BLACK,"",80,4,char,960x160,0.0,153.4,0

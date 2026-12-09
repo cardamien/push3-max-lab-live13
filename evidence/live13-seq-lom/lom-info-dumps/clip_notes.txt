@@ -1,0 +1,70 @@
+id 573
+type Clip
+description This class represents a Clip in Live. It can be either an Audio Clip or a MIDI Clip\\, in an Arrangement or the Session\\, depending on the Track (Slot) it lives in.
+child canonical_parent ClipSlot
+child groove Groove
+child view View
+property color int
+property color_index int
+property end_marker float
+property end_time float
+property has_envelopes bool
+property has_groove bool
+property is_arrangement_clip bool
+property is_audio_clip bool
+property is_midi_clip bool
+property is_overdubbing bool
+property is_playing bool
+property is_recording bool
+property is_triggered bool
+property launch_mode int
+property launch_quantization int
+property legato bool
+property length float
+property loop_end float
+property loop_start float
+property looping bool
+property midi_clip_type int
+property muted bool
+property name str
+property playing_position float
+property position float
+property root_note int
+property scale_intervals IntVector
+property scale_mode bool
+property scale_name str
+property signature_denominator int
+property signature_numerator int
+property start_marker float
+property start_time float
+property velocity_amount float
+property will_record_on_start bool
+function add_new_notes
+function add_warp_marker
+function apply_note_modifications
+function clear_all_envelopes
+function clear_envelope
+function crop
+function deselect_all_notes
+function duplicate_loop
+function duplicate_notes_by_id
+function duplicate_region
+function fire
+function get_all_notes_extended
+function get_notes_by_id
+function get_notes_extended
+function get_selected_notes_extended
+function move_playing_pos
+function move_warp_marker
+function quantize
+function quantize_pitch
+function remove_notes_by_id
+function remove_notes_extended
+function remove_warp_marker
+function scrub
+function select_all_notes
+function select_notes_by_id
+function set_fire_button_state
+function stop
+function stop_scrub
+done

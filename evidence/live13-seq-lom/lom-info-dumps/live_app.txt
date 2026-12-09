@@ -1,0 +1,17 @@
+id 2147418112
+type Application
+description This class represents the Live application.
+children control_surfaces ControlSurface
+child view View
+property average_process_usage float
+property current_dialog_button_count int
+property current_dialog_message str
+property open_dialog_count int
+property peak_process_usage float
+function get_bugfix_version
+function get_document
+function get_major_version
+function get_minor_version
+function get_version_string
+function press_current_dialog_button
+done

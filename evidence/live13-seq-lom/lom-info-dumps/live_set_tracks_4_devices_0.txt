@@ -1,0 +1,38 @@
+id 508
+type RackDevice
+description This class represents a Rack device.
+children chains Chain
+children parameters DeviceParameter
+children return_chains Chain
+child canonical_parent Track
+child chain_selector DeviceParameter
+child view View
+property can_compare_ab bool
+property can_have_chains bool
+property can_have_drum_pads bool
+property can_show_chains bool
+property class_display_name str
+property class_name str
+property has_macro_mappings bool
+property is_active bool
+property is_showing_chains bool
+property latency_in_ms float
+property latency_in_samples int
+property max_num_chains int
+property name str
+property selected_variation_index int
+property type DeviceType
+property variation_count int
+property visible_macro_count int
+function add_macro
+function copy_pad
+function delete_selected_variation
+function insert_chain
+function randomize_macros
+function recall_last_used_variation
+function recall_selected_variation
+function remove_macro
+function save_preset_to_compare_ab_slot
+function store_chosen_bank
+function store_variation
+done

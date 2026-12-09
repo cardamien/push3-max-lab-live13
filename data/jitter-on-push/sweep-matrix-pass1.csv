@@ -1,0 +1,84 @@
+name,route,verdict,settings,frames,planes,type,dim,mean,diff,lit
+jit.bsort,mop,IDENTITY,"",40,4,char,960x160,153.0,0.0,96
+jit.change,mop,IDENTITY,"",40,4,char,960x160,153.6,0.0,96
+jit.fft,mop,BLACK,"",40,2,float32,960x160,0.0,150.4,0
+jit.histogram,mop,PASS,"",40,4,long,,0.0,0.0,0
+jit.normalize,mop,IDENTITY,"",40,4,char,960x160,152.9,0.0,96
+jit.avg4,mop,IDENTITY,"",40,4,char,960x160,152.5,0.0,96
+jit.brass,mop,PASS,"",40,4,char,960x160,128.0,68.7,96
+jit.convolve,mop,BLACK,"",40,4,char,960x160,0.0,153.7,0
+jit.fastblur+args,mop,PASS,"@range 10",40,4,char,960x160,107.0,45.4,96
+jit.robcross,mop,PASS,"",40,4,char,960x160,96.1,89.8,46
+jit.sobel,mop,PASS,"",40,4,char,960x160,21.5,153.6,8
+jit.argb2ayuv,mop,PASS,"",40,4,char,960x160,132.2,59.0,96
+jit.argb2grgb,mop,PASS,"",40,4,char,480x160,114.2,34.9,96
+jit.argb2uyvy,mop,PASS,"",40,4,char,480x160,132.5,60.4,96
+jit.ayuv2argb,mop,PASS,"",40,4,char,960x160,169.5,73.0,96
+jit.ayuv2luma,mop,PASS,"",40,1,char,960x160,180.1,40.4,90
+jit.ayuv2uyvy,mop,PASS,"",40,4,char,480x160,138.9,47.9,93
+jit.colorspace+args,mop,IDENTITY,"@inmode rgb @outmode hsl",40,4,char,960x160,152.3,0.0,96
+jit.grgb2argb,mop,PASS,"",40,4,char,1920x160,169.9,52.9,96
+jit.hsl2rgb,mop,PASS,"",40,4,char,960x160,133.4,48.5,90
+jit.hue+args,mop,PASS,"@hue_angle 120",40,4,char,960x160,144.5,46.1,96
+jit.luma2ayuv,mop,NOFRAMES,"",0,,,,0.0,0.0,0
+jit.luma2uyvy,mop,NOFRAMES,"",0,,,,0.0,0.0,0
+jit.rgb2hsl,mop,PASS,"",40,4,char,960x160,116.4,89.3,96
+jit.rgb2luma,mop,PASS,"",40,1,char,960x160,155.7,28.4,96
+jit.traffic,mop,BLACK,"",40,4,char,960x160,0.0,152.5,0
+jit.uyvy2argb,mop,PASS,"",40,4,char,1920x160,184.3,65.9,96
+jit.uyvy2ayuv,mop,PASS,"",40,4,char,1920x160,181.6,54.5,96
+jit.uyvy2luma,mop,PASS,"",40,1,char,1920x160,181.0,40.1,90
+jit.alphablend,mop,IDENTITY,"",40,4,char,960x160,149.6,0.8,96
+jit.chromakey+args,mop,PASS,"@color 1 1 1 1 @tol 0.3",40,4,char,960x160,136.1,17.6,96
+jit.keyscreen,mop,BLACK,"",40,4,char,960x160,0.0,150.4,0
+jit.lumakey+args,mop,IDENTITY,"@lum 0.9",40,4,char,960x160,150.7,0.0,96
+jit.shade,mop,BLACK,"",40,4,char,960x160,0.0,152.9,0
+jit.xfade+args,mop,PASS,"@xfade 0.5",40,4,char,960x160,111.3,52.5,96
+jit.coerce,mop,IDENTITY,"",40,4,char,960x160,149.0,0.0,96
+jit.concat,mop,PASS,"",40,4,char,1920x160,101.2,84.0,96
+jit.demultiplex,mop,IDENTITY,"",40,4,char,480x160,151.2,0.0,96
+jit.dimmap+args,mop,PASS,"@invert 1 0",40,4,char,960x160,102.4,100.2,96
+jit.glue,mop,IDENTITY,"",40,4,char,960x160,153.1,0.0,96
+jit.matrix,mop,IDENTITY,"",40,4,char,960x160,153.3,0.0,96
+jit.multiplex,mop,IDENTITY,"",40,4,char,1920x160,153.3,0.0,96
+jit.scissors,mop,IDENTITY,"",40,4,char,960x160,151.5,0.0,96
+jit.split,mop,PASS,"",40,4,char,1x160,109.3,61.5,96
+jit.submatrix+args,mop,PASS,"@dim 480 80",40,4,char,480x80,98.6,104.2,96
+jit.thin,mop,IDENTITY,"",40,4,char,960x160,149.0,0.0,96
+jit.transpose,mop,PASS,"",40,4,char,160x960,94.3,88.9,96
+jit.bfg+args,mop,BLACK,"@dim 960 160",40,4,char,960x160,0.0,153.6,0
+jit.gencoord+args,mop,PASS,"@dim 960 160",40,4,char,960x160,191.0,106.1,96
+jit.noise+args,mop,PASS,"@dim 960 160",40,4,char,960x160,128.4,86.4,96
+jit.clip+args,mop,PASS,"@min 0.2 @max 0.6",40,4,char,960x160,124.3,32.9,96
+jit.conway,mop,PASS,"",40,4,char,960x160,5.3,159.0,4
+jit.map+args,mop,PASS,"@map 0 1 1 0",40,4,char,960x160,29.2,121.2,16
+jit.scalebias+args,mop,PASS,"@scale 0.5",40,4,char,960x160,76.6,77.2,96
+jit.op+args,mop,PASS,"@op !",40,4,char,960x160,13.3,163.7,9
+jit.op+args,mop,PASS,"@op * @val 0.5",40,4,char,960x160,43.5,107.2,76
+jit.dimop+args,mop,IDENTITY,"@op max",40,4,char,960x160,152.9,0.0,96
+jit.mxform2d+args,mop,PASS,"@mxform 1 0.3 0 0 1 0 0 0 1",40,4,char,960x160,47.6,137.1,26
+jit.planeop+args,mop,PASS,"@op max",40,1,char,960x160,255.0,104.5,96
+jit.plume,mop,IDENTITY,"",40,4,char,960x160,149.0,0.0,96
+jit.repos,mop,PASS,"",40,4,char,960x160,67.7,96.5,96
+jit.resamp+args,mop,PASS,"@xscale 2 @yscale 2",40,4,char,960x160,38.7,156.4,24
+jit.rota+args,mop,PASS,"@theta 0.5 @zoom_x 1.3 @zoom_y 1.3",40,4,char,960x160,20.5,142.6,24
+jit.rubix+args,mop,IDENTITY,"@rows 4 @cols 8",40,4,char,960x160,153.3,0.0,96
+jit.sprinkle+args,mop,IDENTITY,"@prob 0.3",40,4,char,960x160,153.3,0.0,96
+jit.altern,mop,IDENTITY,"",40,4,char,960x160,153.1,0.0,96
+jit.ameba,mop,PASS,"",40,4,char,960x160,127.3,72.2,96
+jit.eclipse,mop,IDENTITY,"",40,4,char,960x160,150.5,0.0,96
+jit.fluoride,mop,PASS,"",40,4,char,960x160,113.6,63.5,89
+jit.glop,mop,IDENTITY,"",40,4,char,960x160,149.0,0.0,96
+jit.hatch,mop,BLACK,"",40,4,char,960x160,0.0,150.8,0
+jit.plur,mop,IDENTITY,"",40,4,char,960x160,152.9,0.0,96
+jit.roy,mop,NOFRAMES,"",0,,,,0.0,0.0,0
+jit.scanoffset,mop,IDENTITY,"",40,4,char,960x160,150.4,0.0,96
+jit.scanslide,mop,IDENTITY,"",40,4,char,960x160,153.7,0.0,96
+jit.scanwrap,mop,IDENTITY,"",40,4,char,960x160,150.4,0.0,96
+jit.slide+args,mop,PASS,"@slide_up 10 @slide_down 10",40,4,char,960x160,149.3,4.7,96
+jit.streak+args,mop,PASS,"@prob 0.2",40,4,char,960x160,135.9,15.1,96
+jit.tiffany,mop,PASS,"",40,4,char,960x160,87.3,83.7,84
+jit.reverse,mop,NOFRAMES,"",0,,,,0.0,0.0,0
+jit.wake+args,mop,PASS,"@fb 0.9",40,4,char,960x160,241.7,88.1,96
+jit.charmap,mop,BLACK,"",40,4,char,960x160,0.0,150.5,0
+jit.histogram,mop,PASS,"",40,4,long,,0.0,0.0,0

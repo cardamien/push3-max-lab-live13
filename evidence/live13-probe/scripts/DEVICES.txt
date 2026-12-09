@@ -1,0 +1,6 @@
+Probe devices (binaries not committed; both are an empty audio effect template built in Max):
+- Lv13Probe.amxd: plugin~ -> plugout~ (template), udpreceive 7482 -> v8 lv13probe.js <- live.thisdevice. No parameters.
+- Lv13ProbeP.amxd: same, udpreceive 7483, plus 16 live.dial "Probe 1".."Probe 16" (short names Pr1..Pr16), no live.banks (Live auto-banks 8 per bank).
+Shell side: send13.py '<js expression>' sends OSC /cmd to the device (PORT=7482 or 7483); results go to lv13-log.txt beside the device.
+rv.sh NAME BASE '<js arg>' calls request_view_state_change from Lv13ProbeP, takes a Push frame and diffs it per encoder column (coldiff.py).
+probe13.py drives the virtual Push (cc, pad, enc, down/up, shot, grid, open).

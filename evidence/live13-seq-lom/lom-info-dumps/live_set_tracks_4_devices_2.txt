@@ -1,0 +1,26 @@
+id 520
+type MaxDevice
+description This class represents a Max for Live device.
+children audio_inputs DeviceIO
+children audio_outputs DeviceIO
+children midi_inputs DeviceIO
+children midi_outputs DeviceIO
+children parameters DeviceParameter
+child canonical_parent Track
+child view View
+property can_compare_ab bool
+property can_have_chains bool
+property can_have_drum_pads bool
+property class_display_name str
+property class_name str
+property is_active bool
+property latency_in_ms float
+property latency_in_samples int
+property name str
+property type DeviceType
+function get_bank_count
+function get_bank_name
+function get_bank_parameters
+function save_preset_to_compare_ab_slot
+function store_chosen_bank
+done

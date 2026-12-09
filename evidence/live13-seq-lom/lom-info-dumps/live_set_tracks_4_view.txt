@@ -1,0 +1,9 @@
+id 513
+type View
+description Representing the view aspects of a Track.
+child canonical_parent Track
+child selected_device RackDevice
+property device_insert_mode bool
+property is_collapsed bool
+function select_instrument
+done

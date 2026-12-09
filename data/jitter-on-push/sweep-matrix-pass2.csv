@@ -1,0 +1,19 @@
+name,route,verdict,settings,frames,planes,type,dim,mean,diff,lit
+jit.avg4+args,mop,PASS,"@x 8 @y 8",40,4,char,960x160,122.9,39.6,96
+jit.rubix+args,mop,IDENTITY,"@rows 4 @cols 8 @prob 0.5",40,4,char,960x160,150.6,1.6,96
+jit.sprinkle+args,mop,PASS,"@prob 0.5 @x_range 20 @y_range 20",40,4,char,960x160,128.7,33.2,96
+jit.plur+args,mop,PASS,"@x_range 20 @y_range 10 @x_step 8 @y_step 8",40,4,char,960x160,147.1,5.7,96
+jit.scanoffset+args,mop,PASS,"@offset 0.5 @scale 0.5",40,4,char,960x160,150.6,69.4,96
+jit.scanslide+args,mop,PASS,"@slide_up 10 @slide_down 10",40,4,char,960x160,104.3,55.9,96
+jit.scanwrap+args,mop,IDENTITY,"@mode 1",40,4,char,960x160,152.9,0.0,96
+jit.altern+args,mop,BLACK,"@xinterval 20 @yinterval 20 @colwidth 10 @rowheight 10",40,4,char,960x160,0.0,153.0,0
+jit.eclipse+args,mop,PASS,"@rows 8 @columns 16",40,4,char,960x160,182.2,62.1,96
+jit.glop+args,mop,IDENTITY,"@gain 0.9",40,4,char,960x160,150.4,0.0,96
+jit.plume+args,mop,IDENTITY,"@xamount 20 @yamount 20",40,4,char,960x160,149.0,0.0,96
+jit.dimop+args,mop,PASS,"@op max @step 8 8",40,4,char,120x20,161.9,9.1,96
+jit.bsort+args,mop,IDENTITY,"@maxiter 100",40,4,char,960x160,150.7,0.0,96
+jit.normalize+args,mop,PASS,"@amp 2",40,4,char,960x160,208.9,58.4,96
+jit.shade+args,mop,BLACK,"@mode 1",40,4,char,960x160,0.0,153.7,0
+jit.roy+args,mop,NOFRAMES,"@x 1 @y 1",0,,,,0.0,0.0,0
+jit.hatch+args,mop,PASS,"@thresh 0.3 @grid 4",40,4,char,960x160,97.0,58.2,88
+jit.bfg+args,mop,PASS,"@dim 960 160 @basis noise.simplex @scale 10 10",40,4,char,960x160,117.2,115.8,86

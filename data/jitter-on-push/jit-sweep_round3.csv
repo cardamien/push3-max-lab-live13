@@ -1,0 +1,34 @@
+case,mode,verdict,settings,frames,planes,type,dim,mean,diff,lit96,changes,outs,notes,lit_pixels
+jit.geom.close@help,draw,PASS,"",103,4,char,960x160,0.4,153.3,1,32,0,"",2177
+jit.geom.crop@help,draw,PASS,"",106,4,char,960x160,3.2,146.9,4,59,0,"",6200
+jit.geom.decimate@help,draw,PASS,"",104,4,char,960x160,3.4,149.6,12,56,0,"",13866
+jit.geom.dimples@help,draw,PASS,"",104,4,char,960x160,6.5,148.8,11,60,0,"",14642
+jit.geom.displace@help,draw,PASS,"",104,4,char,960x160,6.4,150.0,11,60,0,"",14292
+jit.geom.distribute@help,draw,PASS,"",106,4,char,960x160,0.0,150.7,5,57,0,"",3134
+jit.geom.join@help,draw,PASS,"",110,4,char,960x160,6.3,144.9,15,31,0,"",21456
+jit.geom.multiple@help,draw,PASS,"",108,4,char,960x160,4.2,148.0,6,29,0,"",7219
+jit.geom.normalize@help,draw,PASS,"",111,4,char,960x160,0.0,152.4,0,1,0,"",437
+jit.geom.normgen@help,draw,PASS,"",105,4,char,960x160,6.5,149.5,8,32,0,"",9542
+jit.geom.prop@help,draw,PASS,"",108,4,char,960x160,3.3,148.4,7,31,0,"",8557
+jit.geom.remesh@help,draw,PASS,"",108,4,char,960x160,3.2,149.8,7,32,0,"",8237
+jit.geom.smooth@help,draw,PASS,"",110,4,char,960x160,3.1,150.7,6,33,0,"",7776
+jit.geom.texgen@help,draw,PASS,"",107,4,char,960x160,3.2,151.5,7,33,0,"",8863
+jit.geom.thru@help,draw,PASS,"",105,4,char,960x160,3.3,151.4,7,32,0,"",8863
+jit.geom.xform@help,draw,PASS,"",109,4,char,960x160,2.3,151.8,6,34,0,"",7120
+jit.geometry@help,draw,PASS,"",107,4,char,960x160,7.9,147.8,11,33,0,"",12088
+jit.geom.tomatrix@help,draw,PASS,"",106,4,char,960x160,4.8,149.8,7,35,0,"",8291
+jit.gl.bfg@help,draw,BLACK,"",111,4,char,960x160,0.0,153.7,0,1,0,"",0
+jit.gl.text@help,draw,PASS,"",104,4,char,960x160,0.0,153.3,2,41,0,"",2283
+jit.proxy@help,draw,PASS,"",108,4,char,960x160,1.1,150.4,4,41,0,"",4723
+jit.mo.field@help,draw,PASS,"",99,4,char,960x160,0.0,150.5,1,3,0,"",119
+jit.gradient@help,util,OUTPUT,"",0,,,,0.0,0.0,96,2,40,"matrix 4p char 960x160 first=[0,0,0,0] / matrix 4p char 960x160 first=[255,79,53,80] / matrix 4p char 960x160 first=[255,79,53,80]",0
+jit.graph@help,util,OUTPUT,"",0,,,,0.0,0.0,96,37,40,"matrix 4p char 960x160 first=[0,30,14,0] / matrix 4p char 960x160 first=[0,30,14,0] / matrix 4p char 960x160 first=[0,30,14,0]",0
+jit.mgraphics@help,util,OUTPUT,"",0,,,,0.0,0.0,11,30,40,"matrix 4p char 960x160 first=[255,0,0,0] / matrix 4p char 960x160 first=[255,0,0,0] / matrix 4p char 960x160 first=[255,0,0,0]",0
+jit.linden@help,util,OUTPUT,"",0,,,,0.0,0.0,0,0,4,"msg symbol F[+F]F[-F]F / msg symbol F[+F]F[-F]F[+F[+F]F[-F]F]F[+F]F[-F]F[-F[+F]F[-F]F]F[+F]F[-F]F / msg symbol F[+F]F[-F]F[+F[+F]F[-F]F]F[+F]F[-F]F[-F[+F]F[-F]F]F[+F]F[-F]F[+F[+F]F[-F]F[+F[+F]F[-F]F]F[+F]F[-F]F[-F[+F]F[-",0
+jit.mo.time@help,util,OUTPUT,"",0,,,,0.0,0.0,0,0,78,"float 0 / float 0.021000001579523087 / float 0.03700000233948231",0
+jit.path@help,util,OUTPUT,"",0,,,,0.0,0.0,0,0,22,"list 0 440 / list 0.05300000309944153 440 / list 0.1120000034570694 440",0
+jit.hello@help,util,OUTPUT,"",0,,,,0.0,0.0,0,0,1,"msg text Goodnight Moon",0
+jit.keyscreen@help,util,OUTPUT,"",0,,,,0.0,0.0,96,27,40,"matrix 4p char 960x160 first=[255,14,27,102] / matrix 4p char 960x160 first=[255,14,27,102] / matrix 4p char 960x160 first=[255,14,27,102]",0
+jit.luma2ayuv@help,util,OUTPUT,"",0,,,,0.0,0.0,96,28,40,"matrix 4p char 960x160 first=[255,42,128,128] / matrix 4p char 960x160 first=[255,42,128,128] / matrix 4p char 960x160 first=[255,42,128,128]",0
+jit.openexr@help,util,OUTPUT,"",0,,,,0.0,0.0,0,1,32,"matrix 4p char 960x160 first=[0,0,0,0] / matrix 4p char 960x160 first=[0,0,0,0] / matrix 4p char 960x160 first=[0,0,0,0]",0
+jit.web~@help,util,OUTPUT,"",0,,,,0.0,0.0,40,35,84,"matrix 4p char 960x160 first=[0,0,0,0] / float 0 / matrix 4p char 960x160 first=[0,0,0,0]",0

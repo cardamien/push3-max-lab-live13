@@ -1,0 +1,13 @@
+case,family,object,route,max_ok,live_ok,push_frame,knob_ok,fps_in_live,live_cpu,notes
+rb0,routes,jit.world @output_matrix 1,world,yes,yes,rb0.png,n/a,77-85,123% (all six running),overlapping copies of the torus in the captured frame
+rb1,routes,jit.world @enable 0 then enable 1,world-late,yes,yes,rb1.png,n/a,77-85,shared,works here; failed in JitLab
+rb2,routes,jit.world + jit.gl.pass bloom,world+pass,yes,yes,rb2.png,n/a,77-85,shared,frames arrive but no visible bloom
+rb3,routes,jit.gl.node @capture 1 + jit.gl.tex2mat,node-tex2mat,yes,yes,rb3.png,n/a,77-85,shared,single clean image
+rb4,routes,jit.gl.asyncread,asyncread,yes,yes,rb4.png,n/a,77-85,shared,overlapping copies
+rb5,routes,jit.gl.node + 2x jit.gl.slab gaussian + tex2mat,slab-blur,yes,yes,rb5.png,n/a,77-85,shared,blur visible; GPU effect chain reaches the Push
+mb0,video,jit.movie @output_texture 0 -> v8 crop to 6:1,CPU matrix,yes,yes,mbp_sheet.png,yes (rate),n/a,not measured,bball.mov 15 fps source; Push changed about 9 times a second
+mb1,video,jit.movie @output_texture 1 -> jit.gl.videoplane in node,node-tex2mat,yes,yes,mbp_sheet.png,yes (rate),~60,not measured,dust.mp4 1080p
+mb2,3d,jit.gl.model Seymour.dae (skinned walk animation),node-tex2mat,yes,yes,contact2.png,yes (turn; animtime scrub),~60,not measured,needs a 6:1 frustum camera
+mb3,3d,jit.gl.model glTF scan (Smithsonian coral) with textures,node-tex2mat,yes,yes,contact2.png,yes (turn),~60,not measured,dark under default light
+mb4,geom,jit.gl.model matrixoutput -> togeom -> subdivide -> twist -> waves -> tomesh -> jit.gl.mesh,node-tex2mat,yes,partly,g_sheet.png,yes then froze,~60,not measured,froze on one pose after a 30 Hz knob sweep in Live; worked at slower changes
+mb5,face,jit.gl.model Seymour head bone bound to jit.anim.node,node-tex2mat,yes,yes,not published,yes (turn +-60; nod +-30),~60,not measured,no face bones (jaw/eyes) in any bundled model

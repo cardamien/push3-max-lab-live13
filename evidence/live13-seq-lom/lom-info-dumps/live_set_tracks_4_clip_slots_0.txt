@@ -1,0 +1,24 @@
+id 563
+type ClipSlot
+description This class represents an entry in Lives Session view matrix.
+child canonical_parent Track
+child clip Clip
+property color NoneType
+property color_index NoneType
+property controls_other_clips bool
+property has_clip bool
+property has_stop_button bool
+property is_group_slot bool
+property is_playing bool
+property is_recording bool
+property is_triggered bool
+property playing_status ClipSlotPlayingState
+property will_record_on_start bool
+function create_audio_clip
+function create_clip
+function delete_clip
+function duplicate_clip_to
+function fire
+function set_fire_button_state
+function stop
+done

@@ -1,0 +1,35 @@
+<!doctype html>
+<html><head><meta charset="utf-8"><style>html,body{margin:0;background:#000}</style></head>
+<body><canvas id="c" width="960" height="160"></canvas>
+<script>
+// Draw a Push 3 screen with canvas 2D and hand it to Max as a 4-plane char ARGB matrix named "pushout".
+const c = document.getElementById('c'), g = c.getContext('2d');
+let t = 0, sent = 0;
+function knob(cx, cy, r, v, col) {
+  const a0 = Math.PI * 0.75, a1 = a0 + v * Math.PI * 1.5;
+  g.lineWidth = 4; g.lineCap = 'round';
+  g.strokeStyle = '#333'; g.beginPath(); g.arc(cx, cy, r, a0, a0 + Math.PI * 1.5); g.stroke();
+  g.strokeStyle = col; g.beginPath(); g.arc(cx, cy, r, a0, a1 + 0.001); g.stroke();
+}
+function frame() {
+  t++;
+  g.fillStyle = '#000'; g.fillRect(0, 0, 960, 160);
+  const v = (Math.sin(t / 30) + 1) / 2;
+  g.font = '13px -apple-system, Helvetica'; g.fillStyle = '#aaa'; g.fillText('Cutoff', 8, 34);
+  g.font = '22px -apple-system, Helvetica'; g.fillStyle = '#ff7a1a'; g.fillText(Math.round(v * 100) + ' %', 8, 62);
+  knob(60, 110, 26, v, '#ff7a1a');
+  g.strokeStyle = '#4fc3f7'; g.lineWidth = 2; g.beginPath();
+  for (let x = 0; x <= 110; x += 2) { const y = 110 + 25 * Math.sin(x / 12 + t / 8); x ? g.lineTo(125 + x, y) : g.moveTo(125 + x, y); }
+  g.stroke();
+  const grad = g.createLinearGradient(490, 0, 760, 0); grad.addColorStop(0, '#ff7a1a'); grad.addColorStop(1, '#ffd23f');
+  g.font = '600 28px -apple-system, Helvetica'; g.fillStyle = grad; g.fillText('HTML canvas on Push 3', 490, 60);
+  g.font = '14px -apple-system, Helvetica'; g.fillStyle = '#888'; g.fillText('frame ' + t, 490, 90);
+  const rgba = g.getImageData(0, 0, 960, 160).data, argb = new Uint8Array(rgba.length);
+  for (let i = 0; i < rgba.length; i += 4) { argb[i] = 255; argb[i + 1] = rgba[i]; argb[i + 2] = rgba[i + 1]; argb[i + 3] = rgba[i + 2]; }
+  if (window.max && window.max.setJitterMatrix) {
+    window.max.setJitterMatrix('pushout', { planecount: 4, type: 'char', dim: [960, 160], data: argb });
+    window.max.outlet('frame', t);
+  }
+}
+setInterval(frame, 1000 / 30);
+</script></body></html>

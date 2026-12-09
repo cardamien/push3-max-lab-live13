@@ -1,0 +1,13 @@
+id 572
+type MixerDevice
+description This class represents a Mixer Device in Live\\, which gives you access to the Volume and Panning properties of a Track.
+children sends DeviceParameter
+child canonical_parent Track
+child left_split_stereo DeviceParameter
+child panning DeviceParameter
+child right_split_stereo DeviceParameter
+child track_activator DeviceParameter
+child volume DeviceParameter
+property crossfade_assign int
+property panning_mode int
+done

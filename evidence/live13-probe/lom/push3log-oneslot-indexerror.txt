@@ -1,0 +1,13 @@
+2026-11-11T00:05:44.902921=info { "message": "Push sends greeting to Live" }
+2026-11-11T00:05:44.903057=info { "message": "Starting the main loop" }
+2026-11-11T00:05:45.138007=info { "message": "Push hardware identified" }
+2026-11-11T00:05:45.138054=info { "message": "Firmware 1.0 Build 91" }
+2026-11-11T00:05:45.138097=info { "message": "Board Revision 3" }
+2026-11-11T00:05:45.693392=info { "message": "Received song" }
+2026-11-11T00:05:45.693439=info { "message": "Push script initialized" }
+2026-11-11T00:05:45.808182=info { "message": "Skipping firmware update, not running standalone but compute module is installed" }
+2026-11-11T00:05:46.134961=info { "message": "Push is go" }
+2026-11-11T00:10:13.111224=error { "message": "IndexError: list index out of range" }
+
+Public API call involved: request_view_state_change on the Push 3 control surface, with a one-entry list.
+(Internal file paths and line numbers from the Push helper's trace, and the unit's serial number line, were removed on 2026-12-08.)

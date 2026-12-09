@@ -1,0 +1,59 @@
+id 507
+type Track
+description This class represents a track in Live. It can be either an Audio  track\\, a MIDI Track\\, a Return Track or the Main track. The Main  Track and at least one Audio or MIDI track will be always present. Return Tracks are optional.
+children arrangement_clips Clip
+children clip_slots ClipSlot
+children devices Device
+children take_lanes TakeLane
+child canonical_parent Song
+child group_track Track
+child mixer_device MixerDevice
+child view View
+property arm bool
+property available_input_routing_channels dict
+property available_input_routing_types dict
+property available_output_routing_channels dict
+property available_output_routing_types dict
+property back_to_arranger bool
+property can_be_armed bool
+property can_be_frozen bool
+property can_show_chains bool
+property color int
+property color_index int
+property fired_slot_index int
+property has_audio_input bool
+property has_audio_output bool
+property has_midi_input bool
+property has_midi_output bool
+property implicit_arm bool
+property input_meter_level float
+property input_routing_channel dict
+property input_routing_type dict
+property is_foldable bool
+property is_frozen bool
+property is_grouped bool
+property is_part_of_selection bool
+property is_showing_chains bool
+property is_visible bool
+property mute bool
+property muted_via_solo bool
+property name str
+property output_meter_left float
+property output_meter_level float
+property output_meter_right float
+property output_routing_channel dict
+property output_routing_type dict
+property performance_impact float
+property playing_slot_index int
+property solo bool
+function create_audio_clip
+function create_midi_clip
+function create_take_lane
+function delete_clip
+function delete_device
+function duplicate_clip_slot
+function duplicate_clip_to_arrangement
+function insert_device
+function jump_in_running_session_clip
+function stop_all_clips
+done
