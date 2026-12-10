@@ -2,6 +2,12 @@
 
 All notable changes to this repository, newest first. Dates are when the work was committed.
 
+## 2026-12-10: where Push's sample browser opens for a Max device
+
+- [`guides/samples-from-push.md`](guides/samples-from-push.md): 2 new findings. Sample mode opens in the folder the device was loaded from, so ship the samples there (subfolders, the parent fallback, load route, survival across duplicate, Rack chain and set reopen). In Device mode a sample beside the device replaces the device with a Simpler. A fifth step in "Make it work".
+- Correction: "Expect the root of the browser in Sample mode" (2026-12-09) holds only for the first switch on a device; later Browse presses open in the device's folder.
+- New study [`studies/2026-12-10-push-sample-browser-location.md`](studies/2026-12-10-push-sample-browser-location.md): the folder layouts, routes and states tested.
+
 ## 2026-12-09: samples from Push's browser (Live 13.0b30)
 
 - New guide [`guides/samples-from-push.md`](guides/samples-from-push.md): a Max for Live device with a `live.drop` (Parameter Mode Enable on) gets Push's sample browser, and the picked file arrives as a normal drop. 10 findings: the trigger, what does not count, placement, device types, read at load, several drops, what the device receives, what Push shows, the browser API, Live 12.4.16.
