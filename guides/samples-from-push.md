@@ -28,6 +28,7 @@ Nothing else is needed: no extra object, no script, no Live API call, no visible
 | Know what my device receives | [Push's pick arrives as a normal drop: one path symbol, kept by the live.drop](#pushs-pick-arrives-as-a-normal-drop-one-path-symbol-kept-by-the-livedrop) |
 | Know what Push shows | [What Push shows while a sample is picked for a Max device](#what-push-shows-while-a-sample-is-picked-for-a-max-device) |
 | Make Push open on my device's samples | [Sample mode opens in the folder the device was loaded from, so ship the samples there](#sample-mode-opens-in-the-folder-the-device-was-loaded-from-so-ship-the-samples-there) |
+| Put my device in a Drum Rack pad | [In a Drum Rack pad Push shows the pad's drum browser and a pick replaces the device](#in-a-drum-rack-pad-push-shows-the-pads-drum-browser-and-a-pick-replaces-the-device) |
 | Stop a pick from replacing my device | [In Device mode a sample next to the device replaces the device with a Simpler](#in-device-mode-a-sample-next-to-the-device-replaces-the-device-with-a-simpler) |
 | Load a sample from my own code instead | [Loading a sample through Live's browser API still replaces the device with a Simpler](#loading-a-sample-through-lives-browser-api-still-replaces-the-device-with-a-simpler) |
 
@@ -46,7 +47,8 @@ Confidence: **observed** = seen at least once; **tested** = re-run and checked; 
 | [Push's pick arrives as a normal drop: one path symbol, kept by the live.drop](#pushs-pick-arrives-as-a-normal-drop-one-path-symbol-kept-by-the-livedrop) | 13.0b30 | virtual | 2026-12-09 | tested |
 | [What Push shows while a sample is picked for a Max device](#what-push-shows-while-a-sample-is-picked-for-a-max-device) | 13.0b30 | virtual | 2026-12-09 | tested |
 | [Sample mode opens in the folder the device was loaded from, so ship the samples there](#sample-mode-opens-in-the-folder-the-device-was-loaded-from-so-ship-the-samples-there) | 13.0b30 | virtual | 2026-12-10 | tested |
-| [In Device mode a sample next to the device replaces the device with a Simpler](#in-device-mode-a-sample-next-to-the-device-replaces-the-device-with-a-simpler) | 13.0b30 | virtual | 2026-12-10 | observed |
+| [In Device mode a sample next to the device replaces the device with a Simpler](#in-device-mode-a-sample-next-to-the-device-replaces-the-device-with-a-simpler) | 13.0b30 | virtual | 2026-12-10 | tested |
+| [In a Drum Rack pad Push shows the pad's drum browser and a pick replaces the device](#in-a-drum-rack-pad-push-shows-the-pads-drum-browser-and-a-pick-replaces-the-device) | 13.0b30 | virtual | 2026-12-10 | tested |
 | [Loading a sample through Live's browser API still replaces the device with a Simpler](#loading-a-sample-through-lives-browser-api-still-replaces-the-device-with-a-simpler) | 13.0b30 | virtual | 2026-12-09 | observed |
 | [On Live 12.4.16 Push offers samples only to Simpler, Sampler and Drum Sampler](#on-live-12416-push-offers-samples-only-to-simpler-sampler-and-drum-sampler) | 12.4.16 | virtual | 2026-11-06 | tested |
 
@@ -134,9 +136,11 @@ Live: 13.0b30 | Push: virtual | recorded: 2026-12-09 | confidence: tested
 - **Expect the path in Max's form with the volume name** (`Macintosh HD:/Users/...`). Convert it before giving it to an API that wants a POSIX path. [tested, 2026-12-09]
 - **Read the current file back with a `bang` to the `live.drop`.** It sends the same path again; before any drop it sends `none`. [tested, 2026-12-09]
 - **A second pick on a device that already holds a file replaces it.** [tested, 2026-12-09]
+- **Expect the picked file back after the set is saved and reopened.** On load the `live.drop` sends the saved path by itself (a new device sends `none`), and a `bang` sends it again. [observed, 2026-12-10]
 
 #### Evidence
 - 2026-12-09, Live 13.0b30, virtual Push: a `v8` script logged its inlet. After a pick: one message, the path symbol, no arguments. A `bang` to the `live.drop` before any pick logged `none`; after a pick it logged the same path. Instrument, MIDI effect and audio effect gave the same.
+- 2026-12-10, Live 13.0b30, virtual Push: a kick picked into the probe device; the set saved and reopened. 0.15 s after load the inlet log had the kick's path; a `bang` sent the same path. The same device loaded new logged `none` at load.
 - The conversion to a POSIX path matters for `SimplerDevice.replace_sample`, which refused the volume form in an earlier test (2026-11-30, Live 13.0b28).
 
 ### What Push shows while a sample is picked for a Max device
@@ -159,7 +163,7 @@ Live: 13.0b30 | Push: virtual | recorded: 2026-12-10 | confidence: tested
 
 #### Rules
 - **Put the samples in the device's folder or in subfolders of it.** Once Push has Sample mode on for a device, Browse opens on the folder the device was loaded from, filtered to audio. Loose samples are listed as files. Subfolders that contain audio are listed as folders, and one jog press opens each. [tested, 2026-12-10]
-- **Prefer a subfolder (`Samples/`, `Kicks/`) to loose files beside the `.amxd`.** In Device mode the browser shows the same folder, device included, and a loose sample there is one press away from replacing the device (next finding). [tested, 2026-12-10]
+- **Prefer a subfolder (`Samples/`, `Kicks/`) to loose files beside the `.amxd`.** It keeps Device mode's list to the device and a folder. It does not protect the device: a sample picked in Device mode replaces it, in the subfolder too (next finding). [tested, 2026-12-10]
 - **Do not expect Push to return to the last pick.** The next Browse goes back to the device's folder with the cursor on its first item. This holds whether the last file came from a subfolder or from elsewhere in the library. To step through the files near the last pick, do it in the device: it receives the file's full path. [tested, 2026-12-10]
 - **Expect the browser root the first time.** On a device just loaded, Browse opens in Device mode, and the first press of the lower-left button shows the root. Push then remembers Sample mode for that device until the set is reopened, and every later Browse opens straight in the device's folder. [tested, 2026-12-10]
 - **Expect the nearest parent with audio when the device's folder has none.** If the device's folder holds no audio at any depth, Push opens on the nearest parent folder that does, and the device's own folder is not listed. [tested, 2026-12-10]
@@ -174,14 +178,26 @@ Live: 13.0b30 | Push: virtual | recorded: 2026-12-10 | confidence: tested
 
 ### In Device mode a sample next to the device replaces the device with a Simpler
 
-Live: 13.0b30 | Push: virtual | recorded: 2026-12-10 | confidence: observed
+Live: 13.0b30 | Push: virtual | recorded: 2026-12-10 | confidence: tested
 
 #### Rules
 - **Warn users to light Sample before picking a file.** Device mode also lists the samples in the device's folder, beside the device itself. Pressing the jog wheel on one replaces the Max device with a Simpler holding that file. [observed, 2026-12-10]
-- Whether a file inside a subfolder does the same in Device mode was not tested.
+- **Do not count on a subfolder to prevent it.** Device mode opens subfolders too, and a sample picked inside one replaces the device in the same way. [tested, 2026-12-10]
 
 #### Evidence
 - 2026-12-10, Live 13.0b30, virtual Push: the probe device with two samples beside it. Browse, lower-left button back to Device, one jog step to the first sample, jog press: the track then held a Simpler named after the sample, and the device was gone.
+- 2026-12-10, same rig, twice (the second time after a restart of Live): the probe device with its samples only in `Kicks/`. Device mode, jog to `Kicks`, press to open it, press on the first sample: the track held a Simpler named after that sample; the device received nothing.
+
+### In a Drum Rack pad Push shows the pad's drum browser and a pick replaces the device
+
+Live: 13.0b30 | Push: virtual | recorded: 2026-12-10 | confidence: tested
+
+#### Rules
+- **Do not rely on Push's sample browser for a device placed in a Drum Rack pad.** Browse shows the pad browser (Drums: Drum Sampler, Drum Synth, Impulse, drum samples), not the device's folder. The lower-left button does not change it. A sample picked there replaces the device with a Simpler, and a preset picked there replaces it with that preset; the device receives nothing. [tested, 2026-12-10]
+- An Instrument Rack chain is not affected: see [Sample mode opens in the folder the device was loaded from](#sample-mode-opens-in-the-folder-the-device-was-loaded-from-so-ship-the-samples-there).
+
+#### Evidence
+- 2026-12-10, Live 13.0b30, virtual Push, twice on new tracks: a Drum Rack with one pad (note 36) holding the probe device, loaded through the device's folder path. With the device selected, Browse showed the Drums list; Browse, the lower-left button and a second Browse showed the same list. A press on Drum Synth replaced the device with a Drum Synth preset; a press on a drum sample replaced it with a Simpler named after the sample. The probe's inlet log had no entry.
 
 ### Loading a sample through Live's browser API still replaces the device with a Simpler
 
@@ -207,9 +223,7 @@ Live: 12.4.16 | Push: virtual | recorded: 2026-11-06 | confidence: tested
 ## Open
 
 - A real Push 3 and Push 3 standalone: planned as soon as the standalone's beta is updated.
-- Whether the picked file survives saving and reopening the Live set (Max's reference says a `live.drop` with its parameter on saves it). The browser location does (2026-12-10).
 - Parameter visibility "Automated and stored" (0).
-- A device inside a Drum Rack pad (an Instrument Rack chain works, 2026-12-10).
 - What the file list offers besides audio, and `live.drop`'s `decodemode` for non-wav files.
 - Whether Live 13.0b29 or earlier already had this.
-- Mouse hot-swap in Live's window.
+- Mouse hot-swap in Live's window, and where Push opens for a device dragged in from Live's browser.

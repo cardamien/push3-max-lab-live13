@@ -42,12 +42,13 @@ Second Browse = the Browse after Sample mode was lit once on that device.
 | Looplet, loaded from Synths | browser root, cursor on Synths |
 | Duplicated track | the original's folder; the copy starts in Device mode |
 | Device inside an Instrument Rack chain | its folder; a pick reached it and it stayed in the chain |
-| Set saved and reopened | folder-loaded devices: their folder; category-loaded: the root; all start in Device mode |
+| Set saved and reopened | folder-loaded devices: their folder; category-loaded: the root; all start in Device mode; the `live.drop` sends the saved file's path at load |
+| Device inside a Drum Rack pad (twice) | the Drums pad browser, whatever the lower-left button; a sample pick replaced the device with a Simpler, a Drum Synth pick with that preset |
 
-Device mode lists loose samples beside the device. Pressing the jog wheel on one of them replaced the device with a Simpler holding that file.
+Device mode lists loose samples beside the device. Pressing the jog wheel on one of them replaced the device with a Simpler holding that file. A sample inside `Kicks/`, opened and picked in Device mode, did the same (twice).
 
 ## Not tested
 
-A real Push 3 and Push 3 standalone; a device in a Drum Rack pad; a device loaded by dragging from Live's window; whether a file inside a subfolder also replaces the device in Device mode; whether the `live.drop` keeps its file after the set is reopened. While the probe device sat inside a Rack chain, Device mode's path column once showed a Pack name that was not in the device's path; it was not repeated.
+A real Push 3 and Push 3 standalone; a device loaded by dragging from Live's window. While the probe device sat inside a Rack chain, Device mode's path column once showed a Pack name that was not in the device's path; it was not repeated.
 
 2026-12-10: written for publication; results as measured, none yet checked on a real Push 3.

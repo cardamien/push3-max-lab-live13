@@ -7,6 +7,7 @@ All notable changes to this repository, newest first. Dates are when the work wa
 - [`guides/samples-from-push.md`](guides/samples-from-push.md): 2 new findings. Sample mode opens in the folder the device was loaded from, so ship the samples there (subfolders, the parent fallback, load route, survival across duplicate, Rack chain and set reopen). In Device mode a sample beside the device replaces the device with a Simpler. A fifth step in "Make it work".
 - Correction: "Expect the root of the browser in Sample mode" (2026-12-09) holds only for the first switch on a device; later Browse presses open in the device's folder.
 - New study [`studies/2026-12-10-push-sample-browser-location.md`](studies/2026-12-10-push-sample-browser-location.md): the folder layouts, routes and states tested.
+- Follow-up the same day: a subfolder does not stop a Device-mode pick from replacing the device (finding now tested); new finding: in a Drum Rack pad Push shows the pad's drum browser and a pick replaces the device; the `live.drop` sends its saved file again when the set is reopened.
 
 ## 2026-12-09: samples from Push's browser (Live 13.0b30)
 
